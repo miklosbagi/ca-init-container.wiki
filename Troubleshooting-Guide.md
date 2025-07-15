@@ -1,5 +1,3 @@
-# Troubleshooting
-
 ### ❌ My app doesn't trust the certs
 
 - Did you mount the right CA bundle path?
