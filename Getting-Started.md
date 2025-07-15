@@ -32,7 +32,7 @@ This guide walks you through using ca-init-container in a simple Docker Compose 
 1. Mount /output-certs into your main container under /etc/ssl or wherever the CA bundle is expected.
 1. Set REQUESTS_CA_BUNDLE or SSL_CERT_FILE if needed.
 
-👉 For a complete working example, see [Docker Compose Setup](https://github.com/miklosbagi/ca-init-container/wiki/Getting-Started/Docker-Compose-Setup).
+👉 For a complete working example, see [Docker Compose Setup](https://github.com/miklosbagi/ca-init-container/wiki/Docker-Compose-Setup).
 
 ## 🧱 **Supported Base Images**
 
