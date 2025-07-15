@@ -25,3 +25,31 @@ After running docker-compose up, verify the marker file exists: `ls ./ssl-out/ge
 
 ✅ If present, injection was successful.
 
+## Home Assistant example
+Home assistant doesn't have an option for cert injection. For the dockerized versions, one does not have to use over the fence solutions like [HACI](https://www.github.com/miklosbagi/haci), but can use an init container setup instead, i.e.:
+
+```yaml
+services:
+  ha-certs-init:
+    build:
+      context: https://github.com/miklosbagi/ca-init-container.git#main
+      # pick the correct Dockerfile for your main image (i.e. miniflux runs in alpine, so we use the alpine Dockerfile)
+      dockerfile: Dockerfile.cert-inject-alpine
+    volumes:
+      # map location where the _ca.crt files are at (i.e. root_ca.crt, intermediate_ca.pem, etc)
+      - ../_common/certs:/certs:ro
+      # map the output directory, this is where the ca-init-container generates all the ssl certs, and makes your target container simply suck it up as-is.
+      - ./config/ssl:/output-certs
+
+  homeassistant:
+    image: homeassistant/home-assistant:latest
+    environment:
+      # pithon certificates override
+      REQUESTS_CA_BUNDLE: '/etc/ssl/certs/ca-certificates.crt'
+    volumes:
+      # linux certificates override
+      - './config/ssl:/etc/ssl:ro'
+    depends_on:
+      ha-certs-init:
+        condition: service_completed_successfully
+```
