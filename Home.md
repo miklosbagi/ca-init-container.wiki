@@ -9,7 +9,7 @@ This is especially helpful for images you don’t control (e.g., Home Assistant,
 - [Getting Started](./Getting-Started)
 - [Supported Base Images](./Supported-Base-Images)
 - [Docker Compose Setup](./Docker-Compose-Setup)
-  - [Examples] (./Examples)
+  - [Examples](./Examples)
 - [Kubernetes Init Container](./Kubernetes-Init-Container)
 - [How it Works](./How-it-Works)
 - [Troubleshooting Guide](./Troubleshooting-Guide)
