@@ -1,6 +1,4 @@
-# Docker Compose Setup
-
-## Example `docker-compose.yml`
+Example `docker-compose.yml`
 
 ```yaml
 services:
