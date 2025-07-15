@@ -1,7 +1,5 @@
 # Docker Compose Setup
 
-Here's how to use `ca-init-container` with Docker Compose.
-
 ## Example `docker-compose.yml`
 
 ```yaml
