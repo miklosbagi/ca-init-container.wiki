@@ -33,6 +33,6 @@ spec:
 ```
 
 Ensure your application respects the CA bundle:
-	•	Use REQUESTS_CA_BUNDLE for Python apps
-	•	Use NODE_EXTRA_CA_CERTS for Node.js
+- Use REQUESTS_CA_BUNDLE for Python apps
+- Use NODE_EXTRA_CA_CERTS for Node.js
 
