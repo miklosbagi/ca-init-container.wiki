@@ -29,14 +29,11 @@ After running docker-compose up, verify the marker file exists: `ls ./ssl-out/ge
 
 ✅ If present, injection was successful.
 
-## ☸️ **Kubernetes Init Container**
-
-```markdown
-# Kubernetes Init Container
+## ☸️ Kubernetes Init Container
 
 Use ca-init-container as a Kubernetes `initContainer` to inject CA certs.
 
-## Example Deployment
+### Example Deployment
 
 ```yaml
 apiVersion: apps/v1
