@@ -71,9 +71,6 @@ Ensure your application respects the CA bundle:
 
 ## 🔍 **How it Works**
 
-```markdown
-# How it Works
-
 The init container:
 
 1. Scans the `/certs` folder for `.crt` files
@@ -119,14 +116,10 @@ Sometimes you can’t — for example:
 - You’re using a closed-source image (e.g. Home Assistant)
 - You want to inject different certs per environment
 
----
-
 ### What format do certs need?
 
 - `.crt` extension
 - PEM-encoded (beginning with `-----BEGIN CERTIFICATE-----`)
-
----
 
 ### What if my container expects the CA bundle elsewhere?
 
