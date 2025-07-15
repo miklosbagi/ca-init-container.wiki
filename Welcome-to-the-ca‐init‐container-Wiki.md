@@ -1,5 +1,3 @@
-# Welcome to the ca-init-container Wiki
-
 **ca-init-container** helps you inject custom CA certificates into containers at runtime, so you don’t have to rebuild the base image just to add trust for your own internal CAs.
 
 This is especially helpful for images you don’t control (e.g., Home Assistant, Miniflux) that need to trust internal or self-signed certs.
